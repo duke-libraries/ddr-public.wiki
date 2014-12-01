@@ -1,5 +1,5 @@
 * Update solrconfig.xml for instance of Solr that will be accessed to add workflow state to list of fields returned by 'permissions' requestHandler; e.g.,
-
+```
     <requestHandler name="permissions" class="solr.SearchHandler" >
        <lst name="defaults">
          <str name="facet">off</str>
@@ -23,3 +23,4 @@
          </str>
        </lst>
      </requestHandler>
+```
