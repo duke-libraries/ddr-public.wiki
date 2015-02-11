@@ -1,4 +1,16 @@
-* Update solrconfig.xml for instance of Solr that will be accessed to add workflow state to list of fields returned by 'permissions' requestHandler; e.g.,
+## Rails
+
+Customize config/environments/production.rb
+
+```ruby
+require "uri"
+# replace [root url] with the fully qualified URL to app root
+Ddr::Auth.sso_logout_url += URI.encode_www_form_component("?returnto=[root url]")
+```
+
+## Solr
+
+Update solrconfig.xml for instance of Solr that will be accessed to add workflow state to list of fields returned by 'permissions' requestHandler; e.g.,
 ```
  <requestHandler name="permissions" class="solr.SearchHandler" >
     <lst name="defaults">
@@ -24,3 +36,4 @@
     </lst>
   </requestHandler>
 ```
+
