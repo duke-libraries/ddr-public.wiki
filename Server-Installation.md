@@ -8,6 +8,13 @@ require "uri"
 Ddr::Auth.sso_logout_url += URI.encode_www_form_component("?returnto=[root url]")
 ```
 
+Update config/local_env.yml
+
+```yml
+# replace [contact email] with appropriate email address; e.g., repository-help@duke.edu 
+CONTACT_EMAIL: [contact email]
+```
+ 
 ## Solr
 
 Update solrconfig.xml for instance of Solr that will be accessed to add workflow state to list of fields returned by 'permissions' requestHandler; e.g.,
