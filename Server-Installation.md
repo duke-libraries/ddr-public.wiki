@@ -13,6 +13,8 @@ Update config/local_env.yml
 ```yml
 # replace [contact email] with appropriate email address; e.g., repository-help@duke.edu 
 CONTACT_EMAIL: [contact email]
+# replace [help url] with URL for help link; e.g., http://library.duke.edu/about/depts/repositoryservices/ddr
+HELP_URL: [help url]
 ```
  
 ## Solr
@@ -43,4 +45,3 @@ Update solrconfig.xml for instance of Solr that will be accessed to add workflow
     </lst>
   </requestHandler>
 ```
-
